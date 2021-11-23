@@ -1,0 +1,1 @@
+остальная информация https://genshinpedia.ru/genshin-impact-personazhi/

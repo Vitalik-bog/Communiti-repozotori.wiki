@@ -1,4 +1,4 @@
-# Welcome to the Communiti-repozotori wiki!By Genshin Impact!
+# Welcome to the Communiti-repository wiki!By Genshin Impact!
 ![](https://genshinpedia.ru/wp-content/uploads/2020/11/24.jpg)
 # ```Дилюк```
 Принадлежность: Пиро (огонь)
